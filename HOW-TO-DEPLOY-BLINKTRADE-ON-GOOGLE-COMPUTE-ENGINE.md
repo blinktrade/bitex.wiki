@@ -76,10 +76,6 @@ For development purpose you can use a self signed certificate as follow:
 Edit /etc/nginx/conf.d/${PROJECT}.conf and adjust your env variables using the following template:
 
 ```
-http {
-  include /etc/nginx/sites-enabled/*;
-}
-
 upstream ws_${PROJECT}_gateway {
   server   localhost:8445;
 }
