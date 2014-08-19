@@ -57,7 +57,7 @@ Python Dependencies
 
 ## GENERATING OPENSSL CERTIFICATE 
 
-For production environment you can use [http://www.ssls.com]ssls.com that accept Bitcoin as payment.
+For production environment use [ssls.com](http://www.ssls.com) that accept Bitcoin as payment.
 
 [Instructions to generate CSR from ssls.com](https://support.comodo.com/index.php?/Knowledgebase/Article/View/1/19/csr-generation-using-openssl-apache-wmod_ssl-nginx-os-x)
 
@@ -405,7 +405,6 @@ instruments = [
     # ['BTCXOF', 'XOF', "BTC / CFA Franc" ],
   ]
 ```
-
 
 
 
