@@ -46,7 +46,7 @@ Python Dependencies
 # easy_install requests
 ```
 
-## INSTALL BITEX FROM SOURCE CODE
+## INSTALL BLINKTRADE FROM SOURCE CODE
 
 ```
 # cd /opt
