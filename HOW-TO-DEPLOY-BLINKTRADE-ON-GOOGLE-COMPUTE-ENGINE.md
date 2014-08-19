@@ -18,7 +18,7 @@ $ gcloud config set project ${PROJECT}
 $ gcloud compute ssh ${INSTANCE_NAME} --zone us-central1-a
 ```
 
-## Installing Server Dependencies
+## INSTALL SERVER DEPENDENCIES
 
 Add repositories to sources.list:
 
