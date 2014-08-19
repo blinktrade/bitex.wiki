@@ -55,8 +55,13 @@ Python Dependencies
 # ./build_release.sh
 ```
 
-## GENERATING OPENSSL CERTIFICATE
+## GENERATING OPENSSL CERTIFICATE 
 
+For production environment you can use [http://www.ssls.com]ssls.com that accept Bitcoin as payment.
+
+[Instructions to generate CSR from ssls.com](https://support.comodo.com/index.php?/Knowledgebase/Article/View/1/19/csr-generation-using-openssl-apache-wmod_ssl-nginx-os-x)
+
+For development purpose you can use a self signed certificate as follow:
 ```
 # cd /etc/ssl/certs
 # openssl genrsa -des3 -out server.key 1024
@@ -400,7 +405,6 @@ instruments = [
     # ['BTCXOF', 'XOF', "BTC / CFA Franc" ],
   ]
 ```
-
 
 
 
