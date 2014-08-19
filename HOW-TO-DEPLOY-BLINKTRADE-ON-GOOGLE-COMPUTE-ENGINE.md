@@ -73,7 +73,7 @@ For development purpose you can use a self signed certificate as follow:
 
 You can check your ssl certificate with those commands: 
 ```
-openssl x509 -noout -modulus -in ubuntubitx.com.crt | openssl md5
+openssl x509 -noout -modulus -in server.com.crt | openssl md5
 openssl rsa -noout -modulus -in myserver.key | openssl md5
 ```
 
