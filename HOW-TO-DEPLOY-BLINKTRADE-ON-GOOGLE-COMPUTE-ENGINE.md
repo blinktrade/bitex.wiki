@@ -186,7 +186,7 @@ server {
 
         error_page  404             /404.html;
         location = /40x.html {
-          root /opt/surbitcoin/static;
+          root /opt/bitex/static;
         }
 
 
