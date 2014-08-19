@@ -68,7 +68,7 @@ Python Dependencies
 
 ## SETUP NGINX
 
-Edit /etc/nginx/nginx.conf and adjust your env variables using the following template:
+Edit /etc/nginx/conf.d/${PROJECT}.conf and adjust your env variables using the following template:
 
 ```
 http {
