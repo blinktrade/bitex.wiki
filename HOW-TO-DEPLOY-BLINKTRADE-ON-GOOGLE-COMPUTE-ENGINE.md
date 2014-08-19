@@ -255,12 +255,20 @@ port=8443
 Edit the file /opt/cryptos/Procfile 
 
 ```
-engine: python2.7 apps/trade/main.py --config=/opt/crypto-1/config/trade.conf
-gateway: python2.7 apps/ws_gateway/main.py --config=/opt/crypto-1/config/ws_gateway.conf
-api_receive: python2.7 apps/api_receive/main.py --config=/opt/crypto-1/config/ws_gateway.conf
+engine: python2.7 apps/trade/main.py --config=/opt/bitex/config/trade.conf
+gateway: python2.7 apps/ws_gateway/main.py --config=/opt/bitex/config/ws_gateway.conf
+api_receive: python2.7 apps/api_receive/main.py --config=/opt/bitex/config/ws_gateway.conf
 ```
 
 ## SETUP MAILER.CONF
+```
+trade_pub = "tcp://127.0.0.1:5758"
+template_dir = "/opt/bitex/apps/mailer/templates"
+mailer_log = "/opt/bitex/logs/mailer.log"
+mailchimp_apikey = ""
+mailchimp_newsletter_list_id = "0e52f2b3b8"
+mandrill_apikey = ""
+```
 
 ## START BLINKTRADE PLATFORM
 
