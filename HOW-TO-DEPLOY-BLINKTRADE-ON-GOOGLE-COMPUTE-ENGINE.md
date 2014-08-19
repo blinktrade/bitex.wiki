@@ -1,5 +1,3 @@
-# HOW TO DEPLOY BLINKTRADE ON GOOGLE COMPUTE ENGINE
-
 This guide intent to be a reference point on how to deploy a running instance of your own bitcoin exchange platform.
 
 ## INSTALLING COOGLE COMPUTE ENGINE SDK
