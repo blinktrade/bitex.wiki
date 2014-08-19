@@ -1,6 +1,6 @@
 This guide intent to be a reference point on how to deploy a running instance of your own bitcoin exchange platform.
 
-## INSTALLING ON GOOGLE COMPUTE ENGINE SDK
+## INSTALL GOOGLE COMPUTE ENGINE SDK
 
 You will need to install the following dependencies before start.
 
