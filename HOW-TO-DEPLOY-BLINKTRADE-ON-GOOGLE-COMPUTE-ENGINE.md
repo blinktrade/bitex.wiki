@@ -50,7 +50,7 @@ Python Dependencies
 
 ```
 # cd /opt
-# git clone https://github.com/pinhopro/bitex.git -b zeromq ${PROJECT}
+# git clone https://github.com/blinktrade/bitex.git ${PROJECT}
 # cd /opt/${PROJECT}/jsdev
 # ./build_release.sh
 ```
