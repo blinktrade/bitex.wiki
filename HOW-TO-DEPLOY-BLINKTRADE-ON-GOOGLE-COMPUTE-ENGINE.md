@@ -71,6 +71,12 @@ For development purpose you can use a self signed certificate as follow:
 # openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
 ```
 
+You can check your ssl certificate with those commands: 
+```
+openssl x509 -noout -modulus -in ubuntubitx.com.crt | openssl md5
+openssl rsa -noout -modulus -in myserver.key | openssl md5
+```
+
 ## SETUP NGINX
 
 Edit /etc/nginx/conf.d/${PROJECT}.conf and adjust your env variables using the following template:
