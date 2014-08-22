@@ -1,11 +1,11 @@
-#GIT CLONE BLINKTRADE 
+##GIT CLONE BLINKTRADE 
 
 ```
 # cd /opt
 # git clone https://github.com/blinktrade/bitex.git ${PROJECT}
 ```
  
-#BUILD BITCOIN FROM SOURCE 
+##BUILD BITCOIN FROM SOURCE 
 
 ```
 # echo "deb http://http.debian.net/debian/ oldstable main" >> /etc/apt/sources.list
@@ -17,20 +17,23 @@
 # ./autogen.sh
 # ./configure
 # make
+# make install
 ```
 
-#SETUP testnet FOR BITCOIND
+##SETUP testnet FOR BITCOIND
 
 At this time you should have a bitcoin working properly, what we are going to do is to change the bitcoin.conf to use testnet.
 
-Change your bitcoin.conf, to looks like this, don't forget to replace ${RPC USER} and ${RPC PASSWORD}:
+Change your **~/.bitcoin/bitcoin.conf**, to looks like this, don't forget to replace ${RPC USER} and ${RPC PASSWORD}:
+
+[Running Bitcoin from official wiki](https://en.bitcoin.it/wiki/Running_Bitcoin)
  
 ```
 # You must set rpcuser and rpcpassword to secure the JSON-RPC api
 rpcuser=${RPC USER}
 rpcpassword=${RPC PASSWORD}
  
-testnet=1
+#testnet=1
 listen=1
 daemon=1
 server=1
@@ -41,7 +44,13 @@ walletnotify=/usr/bin/curl http://localhost:9943/api/walletnotify/%s
 blocknotify=/usr/bin/curl http://localhost:9943/api/blocknotify/%s
 ``` 
 
-#SETUP API_RECEIVE
+## TESTING BITCOIND
+
+```
+# bitcoin-cli -conf ~/.bitcoin/bitcoin.conf 
+```
+
+##SETUP API_RECEIVE
 
 API RECEIVE is a service that works with BITCOIN to process payments, 
 
@@ -53,5 +62,4 @@ rpc_url = "http://localhost:18332"
 rpc_username = "your username here"
 rpc_password = "your password here"
 ```
-
 
