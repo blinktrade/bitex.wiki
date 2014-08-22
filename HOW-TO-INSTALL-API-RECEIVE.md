@@ -44,10 +44,11 @@ walletnotify=/usr/bin/curl http://localhost:9943/api/walletnotify/%s
 blocknotify=/usr/bin/curl http://localhost:9943/api/blocknotify/%s
 ``` 
 
-## TESTING BITCOIND
+## CHECK BITCOIND
 
 ```
-# bitcoin-cli -conf ~/.bitcoin/bitcoin.conf 
+# bitcoin-cli -conf=~/.bitcoin/bitcoin.conf getinfo
+# bitcoin-cli -conf=~/.bitcoin/bitcoin.conf getnetworkinfo
 ```
 
 ##SETUP API_RECEIVE
