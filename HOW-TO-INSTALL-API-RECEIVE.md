@@ -46,9 +46,12 @@ blocknotify=/usr/bin/curl http://localhost:9943/api/blocknotify/%s
 
 ## CHECK BITCOIND
 
+You can check the options using ```bitcoin-cli``` help command.
+
 ```
 # bitcoin-cli -conf=~/.bitcoin/bitcoin.conf getinfo
 # bitcoin-cli -conf=~/.bitcoin/bitcoin.conf getnetworkinfo
+# bitcoin-cli -conf=/root/.bitcoin/bitcoin.conf getwalletinfo
 ```
 
 ##SETUP API_RECEIVE
@@ -63,4 +66,22 @@ rpc_url = "http://localhost:18332"
 rpc_username = "your username here"
 rpc_password = "your password here"
 ```
+
+Change your nginx.conf as follow:
+
+```
+http {
+
+  map $http_upgrade $connection_upgrade {
+    default  upgrade;
+    ''       close;
+  }
+
+  upstream ws_${PROJECT}_gateway {
+    server   localhost:9943; 
+  }
+
+}
+```
+
 
