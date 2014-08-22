@@ -67,7 +67,7 @@ rpc_username = "your username here"
 rpc_password = "your password here"
 ```
 
-Change your nginx.conf as follow:
+Change your nginx.conf:
 
 ```
 http {
