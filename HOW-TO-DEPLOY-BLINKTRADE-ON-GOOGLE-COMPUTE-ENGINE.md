@@ -95,6 +95,11 @@ upstream ws_${PROJECT}_gateway {
   server   localhost:8445;
 }
 
+map $http_upgrade $connection_upgrade {
+  default  upgrade;
+  ''       close;
+}
+
 server {
     listen         80;
     server_name    ${PROJECT_DOMAIN};
