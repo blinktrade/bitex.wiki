@@ -35,8 +35,24 @@ Add repositories to sources.list:
 # pip install honcho
 # apt-get install openjdk-7-jre
 ```
+## INSTALL BLINKTRADE FROM SOURCE CODE
+
+```
+# cd /opt
+# git clone https://github.com/blinktrade/bitex.git ${PROJECT}
+# cd /opt/${PROJECT}/jsdev
+# ./build_release.sh
+```
 
 Python Dependencies
+
+For pip users:
+
+```
+# pip install -r requirements.txt
+```
+
+or
 
 ```
 # easy_install pyzmq
@@ -46,14 +62,6 @@ Python Dependencies
 # easy_install requests
 ```
 
-## INSTALL BLINKTRADE FROM SOURCE CODE
-
-```
-# cd /opt
-# git clone https://github.com/blinktrade/bitex.git ${PROJECT}
-# cd /opt/${PROJECT}/jsdev
-# ./build_release.sh
-```
 
 ## GENERATING OPENSSL CERTIFICATE 
 
