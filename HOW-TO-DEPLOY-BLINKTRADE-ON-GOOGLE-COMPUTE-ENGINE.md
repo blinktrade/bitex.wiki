@@ -49,6 +49,7 @@ Python Dependencies
 For pip users:
 
 ```
+# cd /opt/${PROJECT}
 # pip install -r requirements.txt
 ```
 
