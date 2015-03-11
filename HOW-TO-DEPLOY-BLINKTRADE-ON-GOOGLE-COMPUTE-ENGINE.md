@@ -40,8 +40,13 @@ Add repositories to sources.list:
 ```
 # cd /opt
 # git clone https://github.com/blinktrade/bitex.git ${PROJECT}
-# cd /opt/${PROJECT}/jsdev
-# ./build_release.sh
+```
+
+## INSTALL THE FRONTEND PROJECT
+```
+git clone https://github.com/blinktrade/frontend.git
+cd ./jsdev
+./build_release.sh  # Or ./build_release.bat [Windows]
 ```
 
 Python Dependencies
@@ -429,7 +434,6 @@ instruments = [
     # ['BTCXOF', 'XOF', "BTC / CFA Franc" ],
   ]
 ```
-
 
 
 
