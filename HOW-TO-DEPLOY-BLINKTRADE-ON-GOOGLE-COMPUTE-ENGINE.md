@@ -1,8 +1,10 @@
 This guide intent to be a reference point on how to deploy a running instance of your own bitcoin exchange platform.
 
+This documentation is outdated. DO NOT try to run an exchange without knowing EXACTLY what you are doing. You will run into problems and be liable for other people's funds. Proceed with caution.
+
 ## INSTALL GOOGLE COMPUTE ENGINE SDK
 
-You will need to install the following dependencies before start.
+You will need to install the following dependencies before you start.
 
 Install Google Compute Engine SDK (https://developers.google.com/cloud/sdk/)
 
@@ -37,6 +39,22 @@ Add repositories to sources.list:
 ```
 ## INSTALL BLINKTRADE FROM SOURCE CODE
 
+Python Dependencies
+
+For pip users:
+```
+# cd /opt/${PROJECT}
+# pip install -r requirements.txt
+```
+or
+```
+# easy_install pyzmq
+# easy_install crypto
+# easy_install tornado
+# easy_install sqlalchemy
+# easy_install requests
+```
+Then ru the following commands:
 ```
 # cd /opt
 # git clone https://github.com/blinktrade/bitex.git ${PROJECT}
@@ -48,26 +66,6 @@ git clone https://github.com/blinktrade/frontend.git
 cd ./jsdev
 ./build_release.sh  # Or ./build_release.bat [Windows]
 ```
-
-Python Dependencies
-
-For pip users:
-
-```
-# cd /opt/${PROJECT}
-# pip install -r requirements.txt
-```
-
-or
-
-```
-# easy_install pyzmq
-# easy_install crypto
-# easy_install tornado
-# easy_install sqlalchemy
-# easy_install requests
-```
-
 
 ## GENERATING OPENSSL CERTIFICATE 
 
